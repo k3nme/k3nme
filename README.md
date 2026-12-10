@@ -46,8 +46,8 @@ dr-xr-xr-x  mobile/             2015–2018, read-only
 <!-- labs:start -->
 | Repository | | Last push |
 |---|---|---|
-| [kayavak-opensource](https://github.com/k3nme-labs/kayavak-opensource) | `Python`  | 10 Dec 2026 |
-| [kayavak-corrections](https://github.com/k3nme-labs/kayavak-corrections) |  | 19 Nov 2026 |
+| [kayavak-opensource](https://github.com/k3nme-labs/kayavak-opensource) | `Python` kaya: a Markdown checker, and Kayavak's practice project for a first open-source contribution | 10 Dec 2026 |
+| [kayavak-corrections](https://github.com/k3nme-labs/kayavak-corrections) | Report errors and corrections for kayavak.com | 19 Nov 2026 |
 <!-- labs:end -->
 
 <sub>[k3nme.dev](https://k3nme.dev) · [CV](https://k3nme.dev/cv/) · [LinkedIn](https://www.linkedin.com/in/k3nme/) · [X](https://twitter.com/kalyankaushikkn) · [RSS](https://k3nme.dev/rss.xml) — sections above refresh themselves from the site's feed and the GitHub API, [daily](.github/workflows/refresh.yml).</sub>
