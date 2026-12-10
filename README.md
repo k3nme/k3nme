@@ -18,7 +18,7 @@ whether it's still up at 3am
 
 ## Building
 
-| | |
+| Project | What it is |
 |---|---|
 | [**Kayavak**](https://kayavak.com) | Free textbooks that start from zero and go all the way down: software engineering, mathematics, applied CS. Runnable code and a measured lab in every chapter; no accounts, nothing tracked, CC BY-SA 4.0.<br><sub><!-- kayavak:start -->23 books · 292 chapters · ~107 h of reading · WCAG 2.2 AA<!-- kayavak:end --></sub> |
 | [**kaya**](https://github.com/k3nme-labs/kayavak-opensource) | A Markdown checker, specified once and implemented in several languages: Kayavak's practice ground for a first open-source pull request, with real checks and a real review.<br><sub><!-- practice:start -->[5 good first issues](https://github.com/k3nme-labs/kayavak-opensource/issues?q=is%3Aopen+label%3A%22good+first+issue%22) · [6 open pull requests](https://github.com/k3nme-labs/kayavak-opensource/pulls)<!-- practice:end --></sub> |
@@ -27,12 +27,12 @@ whether it's still up at 3am
 
 ```text
 kalyan@k3nme:~$ ls -l ~/practice
-drwxr-xr-x  web-engineering/     current focus
-drwxr-xr-x  accessibility/       current focus
-drwxr-xr-x  java-performance/    current focus
-drwxr-xr-x  platform-devops/     learning in public
-drwxr-xr-x  systems-languages/   learning in public   rust · zig · go
-dr-xr-xr-x  mobile/              2015–2018            read-only now
+drwxr-xr-x  web-engineering/    current focus
+drwxr-xr-x  accessibility/      current focus
+drwxr-xr-x  java-performance/   current focus
+drwxr-xr-x  platform-devops/    learning in public
+drwxr-xr-x  rust-zig-go/        learning in public
+dr-xr-xr-x  mobile/             2015–2018, read-only
 ```
 
 ## Latest writing
