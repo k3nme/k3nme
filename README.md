@@ -38,7 +38,7 @@ dr-xr-xr-x  mobile/             2015–2018, read-only
 ## Latest writing
 
 <!-- writing:start -->
-- [Vartul Mono](https://k3nme.dev/blog/vartul-mono/) · Engineering · Dec 2026
+- [Vartul](https://k3nme.dev/blog/vartul/) · Engineering · Dec 2026
 <!-- writing:end -->
 
 ## Recently pushed to [@k3nme-labs](https://github.com/k3nme-labs)
